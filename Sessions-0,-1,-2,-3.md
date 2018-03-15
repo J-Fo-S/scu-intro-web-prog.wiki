@@ -33,6 +33,10 @@ Your zipped folder should be structured in the following way
         - p5.dom.js
         - p5.sound.js
 
+<b>Upload your zipped and CORRECTLY titled and organized files to [this Google Drive folder](https://drive.google.com/drive/folders/1fniJU1SAv1FYvOdbtnpNWaIvR8dg7t_Y?usp=sharing)</b>
+
+<b>NOTE: Keep a copy of all of your own work as well - just in case. I can't be responsible if you claim you did something but it is not in the folder and you "lost" it. Save your work.</b>
+
 <b>Tips and Resources: 
 Most important is to become familiar with the [p5.js reference page](https://p5js.org/reference/). In particular, be sure that for your shape, color or other function you know:
 1. How many parameters are required as a minimum, and how many parameter options there are as a maximum.

@@ -14,8 +14,22 @@ Yet, when you have a specific bug or problem not addressed in generalized tutori
 
 Now we really begin. Hop over [here for sessions 1-3](https://github.com/J-Fo-S/no-business-business-cards) to learn to code in JavaScript and p5.js. We'll put these new concepts and skills towards our first project: designing our very own generative business cards.
 
-<b>First Assignment: Modify at least 4 of my first 8 code examples. Ideas for modifying include:
+<b>First Assignment: Modify at least 2 of my first 8 code examples. Your modifications must include:
 1. Adding or changing shapes
 2. Adding or changing color
-3. Adding motion
-4. Adding different interactivity (e.g., what can we do besides using mouseX and mouseY for interactivity?)
+3. Adding interactive motion
+4. BONUS: Adding different interactivity (e.g., what can we do besides using mouseX and mouseY for interactivity?)
+
+When you are finished, save all of your files into one folder titled "Assgnt_1_[YOUR STUDENT ID]
+
+Your zipped folder should be structured in the following way
+
+* Assgnt_1_XXXXXXX (folder)
+    - index.html
+    - sketch_01.js
+    - sketch_02.js
+    - libraries (folder)
+        - p5.js
+        - p5.dom.js
+        - p5.sound.js
+

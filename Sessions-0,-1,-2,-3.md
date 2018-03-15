@@ -33,3 +33,14 @@ Your zipped folder should be structured in the following way
         - p5.dom.js
         - p5.sound.js
 
+<b>Tips and Resources: 
+Most important is to become familiar with the [p5.js reference page](https://p5js.org/reference/). In particular, be sure that for your shape, color or other function you know:
+1. What each parameter does
+    - for example:
+    - ```js
+    rect(x,y,w,h,[tl],[tr],[br],[bl])
+    ```
+    - this means the rect (a rectangle) function object requires 4 parameters (also called arguments), one for x position, y position, width and height. HOWEVER, it also can take 4 additional optional parameters for curving the 4 corners. So, <b> this function object has a minimum of 4 parameters required and a maximum of 8 - no less than 4 no more than 8 will work.</b>
+
+
+Rip, Modify and Mash!</b> What this means is that new (and old) programmers should be resourceful and look for interesting code they can copy and modify for their own. Just be sure to <b>give credit to the original creator</b> in the comments at the top of your code.  

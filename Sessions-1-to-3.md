@@ -1,8 +1,8 @@
 ### Sessions 1-3
 
-Now we really begin. Hop over [here for sessions 1-3](https://github.com/J-Fo-S/no-business-business-cards) to learn to code in JavaScript and p5.js. We'll put these new concepts and skills towards our first project: designing our very own generative business cards.
+Now we really begin. Hop over [here for sessions 1-3](https://github.com/J-Fo-S/no-business-business-cards) to learn to code in JavaScript and p5.js. <b> Go through section 1 and the first 8 code examples.
 
-<b>First Assignment: Modify at least 2 of my first 8 code examples. Your modifications must include:
+<b>First Assignment: Modify at least 2 of the first 8 code examples. Your modifications must include:
 1. Adding or changing shapes
 2. Adding or changing color
 3. Adding interactive motion
@@ -48,4 +48,12 @@ Finally, try looking elsewhere to <b>Rip, Modify and Mash!</b>: What this means 
 
 Quality and difficulty vary, but search [codepen](https://codepen.io/search/pens?q=p5.js&limit=all&type=type-pens) for p5.js examples you can modify and reuse. 
 
-There are great resources at some personal sites and design universities too. Check [Allison Parrish](https://creative-coding.decontextualize.com/interaction/), [Gene Kogan](http://genekogan.com/code/p5js-perlin-noise/), or [Jagracar](https://jagracar.com/p5jsSketches.php) for some inspiration AND reusable code.  
+There are great resources at some personal sites and design universities too. Check [Allison Parrish](https://creative-coding.decontextualize.com/interaction/), [Gene Kogan](http://genekogan.com/code/p5js-perlin-noise/), or [Jagracar](https://jagracar.com/p5jsSketches.php) for some inspiration AND reusable code. 
+
+### Assignment: Business Cards Project 
+
+We are now ready to take on a project - designing our own business cards. Return to the [business cards repo](https://github.com/J-Fo-S/no-business-business-cards) and go through sections II through V. See the code examples 9-12 and see what you can do to make your own designs. Focus on shape, color, position and text style and formatting. Good luck! Due date to be announced. 
+
+### Resources for design (intermediate to advanced)
+1. [Lycee Le Corbusier](http://www.lyceelecorbusier.eu/p5js/?page_id=2861)
+2. [Custom shapes and curves](https://programmingdesignsystems.com/shape/custom-shapes/index.html)

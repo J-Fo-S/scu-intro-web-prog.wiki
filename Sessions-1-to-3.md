@@ -57,3 +57,5 @@ We are now ready to take on a project - designing our own business cards. Return
 ### Resources for design (intermediate to advanced)
 1. [Lycee Le Corbusier](http://www.lyceelecorbusier.eu/p5js/?page_id=2861)
 2. [Custom shapes and curves](https://programmingdesignsystems.com/shape/custom-shapes/index.html)
+
+And for those of you who would like to be more sophisticated with your colors than me, [Adobe's online color organizer](https://color.adobe.com/create/color-wheel/) should be of interest.

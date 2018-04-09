@@ -130,7 +130,7 @@ Let's try internal CSS on our image, and add another image at the same time to s
  
 So you can see that though we only entered dimensions once in our internal CSS, it was applied to both images. This is good. However, though the images are the same width, one is higher than the other. This is due to their original dimensions and that width has priority over height. We'll revisit this later.
 
-Finally, let's apply CSS externally to our ```<p>``` element. To do this, we must create and save a CSS filed called "appstyle.css" in the same folder as our index.html file. In our HTML file, we must link the CSS file in the <head> section.
+Finally, let's apply CSS externally to our ```<p>``` element. To do this, we must create and save a CSS filed called "appstyle.css" in the same folder as our index.html file. In our HTML file, we must link the CSS file in the ```<head>``` section.
 
 ```
 <link rel="stylesheet" type="text/css" href="appstyle.css">

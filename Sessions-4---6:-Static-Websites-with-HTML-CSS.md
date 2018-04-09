@@ -148,7 +148,7 @@ p {
 ```
 
 And in our HTML:
-
+```
 <!DOCTYPE html>
 <html>
   <head>
@@ -167,6 +167,7 @@ And in our HTML:
       <p>Yes,</br> I am</br> a paragraph</p>
     </body>
 </html>
+```
 
 We should have vertical pink text in consolas font. Search around for some other attributes you can add that might be interesting. Some may not work the way you think (or at all), and we'll explore more of that next class. Let's now focus on our business card assignment with the remaining time.
 

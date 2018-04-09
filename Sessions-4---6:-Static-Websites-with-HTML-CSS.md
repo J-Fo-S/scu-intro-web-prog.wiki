@@ -61,7 +61,7 @@ Save and open in your browser and you should see larger heading text and smaller
 
 Notice that we sourced the image from the internet - we can do either that or source an image from our own directory (more on that later). And again, the image comes in with its own formatting, which we'll most often want to change.
 
-#### Positioning and Styling with HTML and CSS
+#### Positioning and Styling with HTML
 
 We can do some basic positioning in HTML as well, though it has the shortcomings of having to be manually applied and changed in each case. Still, to see how it works, let's shrink our image to a 200 by 200 pixel square.
 
@@ -90,5 +90,90 @@ Great, it works and interestingly the poorly designed image is easier to read (m
 </html>
 ```
 
+#### Positioning and Styling with CSS
 
+Having touched on HTML, let's turn to CSS. As mentioned, we can use CSS either inline, internally or externally. Inline is probably the least recommended as it's easy to overlook or confuse with internal or external CSS. But, let's check it out. We will change the color and font of the <h1> heading.
+```
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1 style= "color: magenta; font-family: Georgia;"> Yes, I am a heading</h1>
+    <img src="https://public-media.interaction-design.org/images/uploads/88e6e6bc206e2799d637529d590376d4.jpg" 
+      width=20% height=20%>
+    <p>Yes, I am a paragraph</h>
+  </body>
+</html>
+```
+
+Great, it works, but fits in awkwardly inside the opening <h1> tag. Also, note that it has different syntax, such as quotations over attribute and value, and semi-colons. A lot of inline CSS will become confusing to look at and manage.
+
+Let's try internal CSS on our image, and add another image at the same time to show its usefulness.
+
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      img {width: 20%; height: 20%;}
+    </style>
+  </head>
+  <body>
+    <h1 style= "color: magenta; font-family: Georgia;"> Yes, I am a heading</h1>
+      <img src="https://public-media.interaction- 
+            design.org/images/uploads/88e6e6bc206e2799d637529d590376d4.jpg" alt="interaction-design.org">
+      <img src="https://media.wired.com/photos/593265a14dc9b45ccec5da2b/master/w_1200,c_limit/10_watering- 
+            can.jpg" alt="wired.com">
+      <p>Yes, I am a paragraph</p>
+  </body>
+</html>
+```
  
+So you can see that though we only entered dimensions once in our internal CSS, it was applied to both images. This is good. However, though the images are the same width, one is higher than the other. This is due to their original dimensions and that width has priority over height. We'll revisit this later.
+
+Finally, let's apply CSS externally to our <p> element. To do this, we must create and save a CSS filed called "appstyle.css" in the same folder as our index.html file. In our HTML file, we must link the CSS file in the <head> section.
+
+```
+<link rel="stylesheet" type="text/css" href="appstyle.css">
+```
+
+In our CSS file, let's try the following:
+
+```
+p {
+  color: hotpink;
+  font-family: "consolas";
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+```
+
+And in our HTML:
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- css -->
+    <link rel="stylesheet" type="text/css" href="appstyle.css">
+    <style>
+      img {width: 20%; height: 20%;}
+    </style>
+  </head>
+    <body>
+      <h1 style= "color: magenta; font-family: Georgia;"> Yes, I am a heading</h1>
+      <img src="https://public-media.interaction-design.org/images/uploads/88e6e6bc206e2799d637529d590376d4.jpg" 
+        alt="interaction-design.org">
+      <img src="https://media.wired.com/photos/593265a14dc9b45ccec5da2b/master/w_1200,c_limit/10_watering-can.jpg" 
+        alt="wired.com">
+      <p>Yes,</br> I am</br> a paragraph</p>
+    </body>
+</html>
+
+We should have vertical pink text in consolas font. Search around for some other attributes you can add that might be interesting. Some may not work the way you think (or at all), and we'll explore more of that next class. Let's now focus on our business card assignment with the remaining time.
+
+#### Resources
+Here are some essential resources for learning HTML, CSS (and JavaScript) for the web
+
+1. [w3schools.com](https://www.w3schools.com/html/html_basic.asp)
+2. [w3schools.com - css](https://www.w3schools.com/html/html_css.asp)
+3. [w3schools.com - css selectors](https://www.w3schools.com/cssref/css_selectors.asp)
+4. [Mozilla HTML Intro](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)(More technical, but Mozilla is the authority on all things HTML, CSS, JavaScript) 

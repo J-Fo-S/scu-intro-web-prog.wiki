@@ -1,4 +1,4 @@
-### Sessions 4 -6
+### Sessions 4 - 6
 
 We now have a fundamental understanding of using p5.js - a JavaScript library - to generate graphic design in our web browser. We also have a basic understanding of some programming fundamentals, such as using variables, loops and library functions. Even more, we understand how our program links together our JavaScript program and libraries through an html file, which allows all to be visible in our browser. We will focus on this last aspect - linking - to begin building our first static website with HTML and CSS.
 

@@ -92,7 +92,7 @@ Great, it works and interestingly the poorly designed image is easier to read (m
 
 #### Positioning and Styling with CSS
 
-Having touched on HTML, let's turn to CSS. As mentioned, we can use CSS either inline, internally or externally. Inline is probably the least recommended as it's easy to overlook or confuse with internal or external CSS. But, let's check it out. We will change the color and font of the <h1> heading.
+Having touched on HTML, let's turn to CSS. As mentioned, we can use CSS either inline, internally or externally. Inline is probably the least recommended as it's easy to overlook or confuse with internal or external CSS. But, let's check it out. We will change the color and font of the ```<h1>``` heading.
 ```
 <!DOCTYPE html>
 <html>
@@ -105,7 +105,7 @@ Having touched on HTML, let's turn to CSS. As mentioned, we can use CSS either i
 </html>
 ```
 
-Great, it works, but fits in awkwardly inside the opening <h1> tag. Also, note that it has different syntax, such as quotations over attribute and value, and semi-colons. A lot of inline CSS will become confusing to look at and manage.
+Great, it works, but fits in awkwardly inside the opening ```<h1>``` tag. Also, note that it has different syntax, such as quotations over attribute and value, and semi-colons. A lot of inline CSS will become confusing to look at and manage.
 
 Let's try internal CSS on our image, and add another image at the same time to show its usefulness.
 
@@ -130,7 +130,7 @@ Let's try internal CSS on our image, and add another image at the same time to s
  
 So you can see that though we only entered dimensions once in our internal CSS, it was applied to both images. This is good. However, though the images are the same width, one is higher than the other. This is due to their original dimensions and that width has priority over height. We'll revisit this later.
 
-Finally, let's apply CSS externally to our <p> element. To do this, we must create and save a CSS filed called "appstyle.css" in the same folder as our index.html file. In our HTML file, we must link the CSS file in the <head> section.
+Finally, let's apply CSS externally to our ```<p>``` element. To do this, we must create and save a CSS filed called "appstyle.css" in the same folder as our index.html file. In our HTML file, we must link the CSS file in the <head> section.
 
 ```
 <link rel="stylesheet" type="text/css" href="appstyle.css">

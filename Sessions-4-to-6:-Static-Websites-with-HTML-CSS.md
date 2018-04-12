@@ -4,7 +4,7 @@ We now have a fundamental understanding of using p5.js - a JavaScript library - 
 
 #### What Is CSS?
 
-CSS is a file type which stands for "Cascading Style Sheets". Simply put, CSS allows us to both <b>position</b> and <b>style</b> all of our elements in our HTML pages (e.g. sections, text, images, etc.). One important benefit of using CSS is that we can use native <b>elements</b>, <b>ID</b> and <b>class</b> to position and style many elements with only one script. 
+CSS is a file type which stands for "Cascading Style Sheets". Simply put, CSS allows us to both <b>position</b> and <b>style</b> all of our elements in our HTML pages (e.g. sections, text, images, etc.). One important benefit of using CSS is that we can use native HTML <b>elements</b>, <b>ID</b> and <b>class</b> to position and style many elements with only one script. 
 
 Imagine you have a website with a header, a footer, a left navigation column, and a center content section. Each navigation column link opens to another page with the same setup but different content. You want the layout, color scheme and text format to be consistent throughout all of it. Using HTML, you would have to rewrite the specifications for each element on each page - very time consuming! And if you find a mistake or want to change something, then you must redo each one. This is not ideal.
 

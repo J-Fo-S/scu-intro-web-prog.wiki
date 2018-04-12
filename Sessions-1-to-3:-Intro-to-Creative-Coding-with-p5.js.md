@@ -52,7 +52,7 @@ There are great resources at some personal sites and design universities too. Ch
 
 ### Assignment: Business Cards Project 
 
-We are now ready to take on a project - designing our own business cards. Return to the [business cards repo](https://github.com/J-Fo-S/no-business-business-cards) and go through sections II through V. See the code examples 9-12 and see what you can do to make your own designs. Focus on shape, color, position and text style and formatting. Good luck! <b>The deadline for submission is April 18th at 11:59 p.m.</b> See the assessment rubric [here](https://github.com/J-Fo-S/scu-intro-web-prog/blob/master/resources/assignments_rubric.pdf). [Upload submissions here](https://goo.gl/forms/P2eW3CEjgegD8e8h2) 
+We are now ready to take on a project - designing our own business cards. Return to the [business cards repo](https://github.com/J-Fo-S/no-business-business-cards) and go through sections II through V. See the code examples 9-12 and see what you can do to make your own designs. Focus on shape, color, position and text style and formatting. Good luck! <b>The deadline for submission is April 19th at 11:59 p.m.</b> See the assessment rubric [here](https://github.com/J-Fo-S/scu-intro-web-prog/blob/master/resources/assignments_rubric.pdf). [Upload submissions here](https://goo.gl/forms/P2eW3CEjgegD8e8h2) 
 
 ### Resources for design (intermediate to advanced)
 1. [Lycee Le Corbusier](http://www.lyceelecorbusier.eu/p5js/?page_id=2861)

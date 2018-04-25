@@ -49,5 +49,8 @@ In this block of html, the ```div``` element, or container, is parent of all oth
 ### Flex
 
 
+### Resources
 
+[Flexbox cheatsheet](https://yoksel.github.io/flex-cheatsheet/)
+[Everything to know about flexbox](https://medium.freecodecamp.org/understanding-flexbox-everything-you-need-to-know-b4013d4dc9af)
 

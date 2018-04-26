@@ -4,7 +4,7 @@ Last session we learned the basics of linking HTML and CSS files. In particular,
 
 In this session, we'll work with creating our own layout for a home page that will work with (hopefully) any browser or device. 
 
-### Pixels vs. Proportions
+### Pixels vs. Proportions and Percentages
 
 We touched on the importance of using proportions when we were designing in p5.js. The same logic applies here, except instead of employing ratios (HTML and CSS can't compute these), we will use <b>percentages</b>. In principle, percentages should guarantee that our elements, whether they be text, graphics or images, fit into a browser display of any dimension. Of course, it often isn't quite as easy as this, but we will discuss further requirements later.
 
@@ -46,8 +46,62 @@ We will learn 2 more important concepts in this session, the first of which is e
 
 In this block of html, the ```div``` element, or container, is parent of all other elements. The reason this is important is that we can either have child elements <b>inherit</b> properties of the parent container, or not. Whether to do so or not depends on one's objectives, but note that if an element, class or id is not behaving the way you expected, it could have something to do with inheritance.
 
-### Flex
+### Flexbox
 
+The other important concept - more of a method actually - is the use of ```flexbox```. What flexbox allows us to do is to treat HTML elements like a grid, and arrange their layout as rows or columns (e.g. horizontally or vertically). We can apply this same method to classes and ids that span across elements as well. For example, let's say we have 2 HTML elements with the same id: a navigation bar for site links and an article section for the main text and images. Perhaps we want the elements arranged as columns side by side, with the navigation bar on the left and the article section on the right. Also, we would like the article section to be larger than the navigation bar, since it is the main focus of the page. We can accomplish this with HTML, CSS and flexbox like so:
+
+```
+<body>
+        <div id="main">
+            <article>
+                <img id = "image-main" src="https://media.wired.com/photos/593265a14dc9b45ccec5da2b/master/w_1200,c_limit/10_watering-can.jpg" alt="wired.com">
+            </article>
+
+            <nav class = "font">
+                <h1 class="header">Me</h1>
+                <a href="html/about.html">About Me</br></a>
+                </br>
+                </br> 
+            </nav>
+        </div>
+    </body>
+```
+```
+#main {
+ min-height: 98%;
+ max-height: 98%;
+ margin: 0px;
+ padding: 0px;
+ display: flex;
+ flex-flow: row;
+ opacity: 0.75; 
+ }
+
+#main > nav {
+ margin: 2%;
+ padding: 2%;
+ border: 10px solid #ffffff;
+ border-radius: 5%;
+ background: #fff;
+ flex: 1 1 0;
+ order: 1;
+ }
+
+#main > article {
+ margin: 2%;
+ padding: 2%;
+ border: 1px solid #cccc33;
+ background: #000;
+ border-radius: 5%;
+ flex: 3 1 0;
+ order: 2;
+ overflow: scroll;
+ }
+```
+
+There is a lot to digest here, so let's focus only on the particular HTML and CSS properties that we need to. For HTML, notice that we have a ```<div>``` parent element with ```id=main``` that contains our ```<article>``` and ```<nav>``` child elements. In the CSS, the ```#main > nav``` and ```#main > article``` means to select all nav and article elements that belong to the parent id of #main. ```display: flex``` and ```flex-flow: row``` means we want to organize these elements in a row. In ```#main > nav``` and ```#main > article```, ```flex: 1 1 0``` and ```flex: 3 1 0``` means to first size our elements proportionally by 1/3, second shrink automatically, and third automatically fill the available screen space.
+
+Okay, while this may seem confusing at first, try to change some of the numbers for these CSS properties to visualize the results. Also, there are excellent resources for CSS Flexbox below - be sure to try them. 
 
 ### Resources
 

@@ -105,6 +105,17 @@ Okay, while this may seem confusing at first, try to change some of the numbers 
 
 ### Attendance Question - [Complete This Form](https://goo.gl/forms/QGCJhvDkvu1kNoJ03)
 
+### Assignment
+
+For your web layout assignment, you must do the following with the basic layout template (or start an entirely new one):
+1. Change the layout arrangement of the html files
+2. Add one more HTML element to the #main id
+3. Change the image
+4. Add one more html page (either for your CV or portfolio - or perhaps a blog, etc.)
+5. Change the color scheme
+6. Change the fonts
+7. Add information for your home site, about and CV/portfolio/etc. pages
+
 ### Resources
 
 [Flexbox cheatsheet](https://yoksel.github.io/flex-cheatsheet/)

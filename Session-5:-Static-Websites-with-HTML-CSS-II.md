@@ -103,6 +103,8 @@ There is a lot to digest here, so let's focus only on the particular HTML and CS
 
 Okay, while this may seem confusing at first, try to change some of the numbers for these CSS properties to visualize the results. Also, there are excellent resources for CSS Flexbox below - be sure to try them. 
 
+### Attendance Question - [Complete This Form](https://goo.gl/forms/QGCJhvDkvu1kNoJ03)
+
 ### Resources
 
 [Flexbox cheatsheet](https://yoksel.github.io/flex-cheatsheet/)

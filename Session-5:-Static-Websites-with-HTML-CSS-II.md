@@ -25,6 +25,10 @@ Open then entire ```basic-layout``` folder in your Sublime 3 text editor, and vi
 
 Experiment for a few minutes with familiar (or unfamiliar) properties by changing their values. Are the results what you expected?
 
+### HTML Elements
+
+HTML has an extensive list of elements available for the structure and content display of webpages. The template code provided for this session features some of the most common (and a few required) examples, such as ```<!DOCTYPE>, <html>, <head>, <body>, <div>, <article>, <img>, <a>, <nav>```. To learn more about these and other HTML Element, [use this reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) 
+
 ### Parent and Child Elements
 
 We will learn 2 more important concepts in this session, the first of which is elements being either <b>parent</b> or <b>child</b>. The concept is fairly simple: In ```html``` an element is a parent if it contains other elements inside of it, and an element is a child if it is inside of a parent element (called container). For example:

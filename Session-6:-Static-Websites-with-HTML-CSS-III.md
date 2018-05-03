@@ -4,6 +4,8 @@ For this session, we will spend time on our assignment task of designing our hom
 
 When you have the basic structure in place, you may wish to add some more unique stylistic flair. Below is a list of relatively simple CSS style techniques and tricks to experiment with.
 
+[Multi-Image Layouts](https://www.w3schools.com/css/tryit.asp?filename=trycss3_flexbox_image_gallery)
+
 [Blurring Text](https://css-tricks.com/snippets/css/blurry-text/)
 [Linear Gradient](https://css-tricks.com/snippets/css/css-linear-gradient/)
 [Radial Gradient](https://css-tricks.com/snippets/css/css-radial-gradient/)

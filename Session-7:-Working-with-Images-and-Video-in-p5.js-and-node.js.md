@@ -77,8 +77,10 @@ So we have a trade-off – if we have higher resolution we often have higher com
 
 In digital visualization programs such as p5.js, each pixel can normally contain up to 4 values. Most often, these 4 values are for RGBA (red, green, blue, alpha). Thus, for each pixel we can specify on a range of 0-255 how much red, green, blue and alpha we want. If we only use 3 values, then we only specify RGB (alpha will be default). If we only use 2 values, we only specify greyscale and alpha, and one value is only grayscale. In fact, we've already done this before with basic drawing code such as the following:
 
-```fill(255, 0, 255);
-ellipse(20, 40, 10, 10);```
+```
+fill(255, 0, 255);
+ellipse(20, 40, 10, 10);
+```
 
 This code is saying draw an ellipse and color each pixel purple (fuchsia to be more specific). No alpha value is given, so by default it will not be transparent. This simple code then colors the 80 pixels of our ellipse purple.
 
@@ -92,14 +94,16 @@ The camera stream is no longer shown, but we can still make out the footage thro
 
 But how is this actually happening, let's look at a section of the code and the sneaky trick JavaScript uses in order to process pixel values faster.
 
-```cap.loadPixels(); // loads the pixels to get the color attributes of each XY position
+```
+cap.loadPixels(); // loads the pixels to get the color attributes of each XY position
   for (var y = 0; y < h; y += 20) {
     for (var x = 0; x < w; x += 20) {
       var pixVals = ((y*w)+x)*4; 
       fill(cap.pixels[pixVals], cap.pixels[pixVals+1], cap.pixels[pixVals+2]);  
       rect(x, y, 15, 15);
     }
- }```
+ }
+```
 
 In the two for loops, notice that we increment x and y by 20 pixels each loop. This is our step size between each rect() we draw. Then look at var pixVals - this is the secret. What is this odd ((y*w)+x)*4 calculation for? 
 

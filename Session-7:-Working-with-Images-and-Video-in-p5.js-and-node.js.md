@@ -39,7 +39,8 @@ As much if not all of our work with computer vision will focus on camera work, w
 
 With video and camera (and generally images too) we will want to load them in the setup() function and then draw (or update) them in the draw() function. Why? Well, since setup() only runs once, video and camera will be frozen on the first frame the entire program. Like our earlier "sketches" in the canvas(), we'll need to update and continually "draw" each video and camera frame. We can do so for our webcam by the following method (see the p5.js example section and change createCapture() to createVideo() for video):
 
-```function setup() {
+```
+function setup() {
   createCanvas(640, 480);
   cap = createCapture(VIDEO);
   cap.size(640, 480);
@@ -47,7 +48,8 @@ With video and camera (and generally images too) we will want to load them in th
 }
 function draw() {
   image(cap, 0, 0, w, h);
-}```
+}
+```
 
 So what is happening here? Simply put, in the setup() function we are creating our canvas display, loading the p5.js camera DOM object (html terminology, see here) into the variable cap, giving cap the same size as our canvas, and hiding it. This last part might seem odd, but we hide it so we can then draw it in an image() function container in the draw() function, which allows the camera to update each frame also be resized by us. 
 With this basic starter, you may follow along the camera sketches showing different techniques of using the camera feed. Have fun and experiment with the parameters and adding your own funcitons and variables, and make it more interactive. When ready, we can then move onto pixels.

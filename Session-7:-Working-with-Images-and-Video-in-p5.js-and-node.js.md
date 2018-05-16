@@ -20,7 +20,11 @@ If you installed it correctly, you’ll get a version number like 0.12.7. The no
 
 ```$ npm -v```
 
-Once node and npm are in place, you’re ready to begin working with images and video.
+Lastly, we'll need to install http-server, which is a simple, zero-configuration server to use for local development and tessting
+
+```$ npm install http-server -g```
+
+Once node, npm and http-server are in place, you’re ready to begin working with images and video.
 
 Run your simple server by changing to the local directory of your p5.js index.html file:
 ```$ cd /[YOUR LOCAL FILE ADDRESS]```

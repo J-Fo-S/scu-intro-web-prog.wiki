@@ -134,3 +134,9 @@ The field and technologies are advanced, and we will begin some basic experiment
 Besides being interesting to look at, what is so useful about this method of computer vision? For starters, it gives us pixel coordinates for up to 60 different locations on the face. Check out some of the example p5.js programs we made with using this data, such as detecting emotions and skin tones, and think of how you would like to use this data for your own purposes!
 
 (NOTE: For more technical information on this library and its techniques, see here).
+
+### Assignment 3
+
+Take any template code of mine or online examples you find interesting, and manipulate the pixels of images, video or cam feed in an unique way. If you use an example online, be sure to credit the source and include it so I can check that you modified it and did not simply copy it.
+
+**Due 5/24 @ 11:59 P.M. (23:59)

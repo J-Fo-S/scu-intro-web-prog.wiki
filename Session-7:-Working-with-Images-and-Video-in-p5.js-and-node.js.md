@@ -139,4 +139,4 @@ Besides being interesting to look at, what is so useful about this method of com
 
 Take any template code of mine or online examples you find interesting, and manipulate the pixels of images, video or cam feed in an unique way. If you use an example online, be sure to credit the source and include it so I can check that you modified it and did not simply copy it.
 
-**Due 5/24 @ 11:59 P.M. (23:59)
+**Due 5/24 @ 11:59 P.M. (23:59)**

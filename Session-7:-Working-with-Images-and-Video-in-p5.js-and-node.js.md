@@ -24,6 +24,8 @@ Lastly, we'll need to install http-server, which is a simple, zero-configuration
 
 ```$ npm install http-server -g```
 
+Note, you may have to run ```$ sudo npm install http-server -g``` if the above doesn't install. If so, do so and enter your user/administrator password (the one for logging onto your computer)
+
 Once node, npm and http-server are in place, you’re ready to begin working with images and video.
 
 Run your simple server by changing to the local directory of your p5.js index.html file:

@@ -1,0 +1,1 @@
+npm install jsdom before creating json package

@@ -57,4 +57,4 @@ Your final project is to embed one of your p5.js programs into your website. Thi
 3. CV/Portfolio
 4. p5.js program
 
-### Due Date: TBD
+### Due Date: June 21st at 11:59 p.m. - Submit on the Course Home Page!
